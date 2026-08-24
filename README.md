@@ -1,8 +1,7 @@
 <div align="center">
   <img src="assets/readme/documentation-style-hero.svg" alt="AIALRA 中文技术文档协作规范从事实来源到首次阅读交付的流程" />
 
-# AIALRA Documentation Style
-
+<h1 align="center">AIALRA Documentation Style</h1>
 **让第一次阅读技术文档的人理解结果、判断边界并完成下一步操作**
 
 <sub>本文所有状态、数量和日期均依据当前 `SKILL.md`、Git 提交历史和 GitHub 仓库元数据</sub>

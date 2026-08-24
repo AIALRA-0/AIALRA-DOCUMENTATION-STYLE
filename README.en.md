@@ -1,8 +1,7 @@
 <div align="center">
   <img src="assets/readme/documentation-style-hero.svg" alt="AIALRA technical documentation flow from verified sources to a first-reader-ready deliverable" />
 
-# AIALRA Documentation Style
-
+<h1 align="center">AIALRA Documentation Style</h1>
 **Help first-time readers understand the result, judge the boundary, and take the next action**
 
 <sub>Every status, quantity, and date in this document is based on the current `SKILL.md`, Git history, and GitHub repository metadata</sub>
