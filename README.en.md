@@ -1,8 +1,7 @@
 <div align="center">
   <img src="assets/readme/documentation-style-hero.svg" alt="AIALRA technical documentation flow from verified sources to a first-reader-ready deliverable" />
 
-# AIALRA Documentation Style
-
+<h1 align="center">AIALRA Documentation Style</h1>
 **Help first-time readers understand the result, judge the boundary, and take the next action**
 
 <sub>Every status, quantity, and date in this document is based on the current `SKILL.md`, Git history, and GitHub repository metadata</sub>
@@ -20,7 +19,7 @@
   <sub>Figure 1. Verified facts move through structure and explanation into a first-reader-ready technical document</sub>
 </div>
 
-## 1 Project scope
+## 1. Project scope
 
 AIALRA Documentation Style is a repository-contained Skill for Chinese technical writing with low information density, clear provenance, and explicit boundaries [1]
 
@@ -28,11 +27,9 @@ A Skill is a reusable set of working instructions. This repository stores its na
 
 The specification guides documentation collaboration. It does not change implementation logic, guess unverified facts, or replace architecture, security, legal, or domain acceptance
 
-## 2 Core rules
+## 2. Core rules
 
 <div align="center">
-
-Table 2.1. Reading problems addressed by the specification
 
 | Reading problem | Required treatment | Expected outcome |
 | --- | --- | --- |
@@ -45,13 +42,13 @@ Table 2.1. Reading problems addressed by the specification
 | Terms change across sections | Keep one stable name for each object | Cross-section interpretation remains stable |
 | Examples include real data | Use neutral names, obvious placeholders, and `.invalid` domains | Credentials and personal data stay out of documents |
 
+Table 2.1. Reading problems addressed by the specification
+
 </div>
 
-## 3 Decision priority
+## 3. Decision priority
 
 <div align="center">
-
-Table 3.1. Conflict-resolution order
 
 | Priority | Source | Treatment |
 | ---: | --- | --- |
@@ -60,15 +57,15 @@ Table 3.1. Conflict-resolution order
 | 3 | Repository constraint | Follow maintenance rules declared by the current repository |
 | 4 | This specification | Apply its writing rules where higher-priority sources are silent |
 
+Table 3.1. Conflict-resolution order
+
 </div>
 
 Only conflicts that materially change the result should be returned to the user. Other conflicts should be explained and resolved directly [1]
 
-## 4 Explanation model
+## 4. Explanation model
 
 <div align="center">
-
-Table 4.1. Six explanation elements for an important technical object
 
 | Element | Question | Apply it when |
 | --- | --- | --- |
@@ -79,15 +76,15 @@ Table 4.1. Six explanation elements for an important technical object
 | Responsibility | Who fills, runs, reviews, or maintains it | The object involves an operation |
 | Boundary | What happens when a requirement is not met | The object has a failure path |
 
+Table 4.1. Six explanation elements for an important technical object
+
 </div>
 
 Definition, purpose, shape, and source are the base elements. Responsibility and boundary are added when the object involves an operation or failure path [1]
 
-## 5 Document structure
+## 5. Document structure
 
 <div align="center">
-
-Table 5.1. Organization of content units
 
 | Content unit | Structural rule | Common failure |
 | --- | --- | --- |
@@ -99,11 +96,13 @@ Table 5.1. Organization of content units
 | Identifier | Preserve code, field, command, and standard names | Translate names that machines consume |
 | Uncertainty | Label assumptions, pending facts, and inferences | Present an unverified statement as fact |
 
+Table 5.1. Organization of content units
+
 </div>
 
 Chinese prose does not use the Chinese full-stop character. A semicolon can separate clauses inside a paragraph, while paragraphs and list entries end without terminal Chinese punctuation [1]
 
-## 6 Workflow
+## 6. Workflow
 
 <div align="center">
 
@@ -127,11 +126,9 @@ Figure 6.1. Execution order for one writing task
 
 The process performs one check before delivery. Another iteration begins only after user feedback or a change in facts [1]
 
-## 7 Technical-content rules
+## 7. Technical-content rules
 
 <div align="center">
-
-Table 7.1. Facts required for common technical objects
 
 | Object | Required content | Failure boundary |
 | --- | --- | --- |
@@ -141,11 +138,13 @@ Table 7.1. Facts required for common technical objects
 | Protocol | Separate textual protocols from machine rules, then explain responsibility in data-flow order | Name the owner of the final state transition |
 | Example | Goal, size, source, safety, and executability | Never present placeholders as deployable production values |
 
+Table 7.1. Facts required for common technical objects
+
 </div>
 
 A textual protocol is interpreted by an Agent, user, or external executor. A machine rule is checked by executable constraints and returns a deterministic state [1]
 
-## 8 Usage
+## 8. Usage
 
 The repository has no installer, dependency manifest, or automated release. [`SKILL.md`](SKILL.md) is the sole specification source
 
@@ -157,11 +156,9 @@ Third, enable the Skill for Chinese technical reports, plans, status updates, ta
 
 Fourth, keep current user instructions, factual sources, and repository rules at higher priority than general writing preferences
 
-## 9 Scope boundary
+## 9. Scope boundary
 
 <div align="center">
-
-Table 9.1. Included and excluded tasks
 
 | Task | Applicable | Reason |
 | --- | --- | --- |
@@ -173,9 +170,11 @@ Table 9.1. Included and excluded tasks
 | Legal, medical, or security acceptance | No | A writing rule cannot replace domain experts |
 | External standard whose format must be preserved | Conditional | Keep the standard structure and identify its source |
 
+Table 9.1. Included and excluded tasks
+
 </div>
 
-## 10 Maintenance
+## 10. Maintenance
 
 - Record a long-term preference only when the user explicitly requests long-term use
 
@@ -187,11 +186,9 @@ Table 9.1. Included and excluded tasks
 
 - Use Git history to preserve rule changes; the repository currently has 2 specification commits [2]
 
-## 11 Verification record
+## 11. Verification record
 
 <div align="center">
-
-Table 11.1. Checks completed while building this landing page
 
 | Check | Result | Evidence |
 | --- | --- | --- |
@@ -203,9 +200,11 @@ Table 11.1. Checks completed while building this landing page
 | Privacy review | Passed | The specification requires placeholders and the README contains no deployment detail or user identifier |
 | Bilingual structure | Passed | Chinese primary and English backup files correspond |
 
+Table 11.1. Checks completed while building this landing page
+
 </div>
 
-## 12 Known gaps
+## 12. Known gaps
 
 - The repository has no license file. External users should avoid assuming permission to copy, modify, or distribute the content before explicit authorization
 
@@ -215,7 +214,7 @@ Table 11.1. Checks completed while building this landing page
 
 - The repository contains no example document or failure case, so readers must infer the effect from the rules
 
-## 13 References
+## 13. References
 
 [1] AIALRA, “AIALRA documentation collaboration specification,” [`SKILL.md`](SKILL.md), Jul. 21, 2026
 
